@@ -1,0 +1,75 @@
+.features-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 60px 40px;
+    background-color: #ffffff;
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+  
+  .features-intro {
+    max-width: 400px;
+  }
+  
+  .features-title {
+    font-size: 2rem;
+    font-weight: 900;
+    color: #1f1f1f;
+    margin-bottom: 1rem;
+    text-align: left;
+  }
+  
+  .features-description {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 1.5rem;
+    text-align: left;
+  }
+  
+  .features-button {
+    background-color:rgb(231, 150, 28,1.5);
+    color: white;
+    border: none;
+    padding: 0.8rem 1.6rem;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .features-button:hover {
+    background-color: rgb(57, 55, 55);
+  }
+  
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    flex: 1;
+    max-width: 700px;
+  }
+  
+  .feature-card {
+    background-color:rgb(231, 150, 28,1.5);
+    color: white;
+    padding: 2rem;
+    border-radius: 0.5rem;
+    text-align: center;
+    transition: transform 0.3s ease;
+  }
+  
+  .feature-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .feature-title {
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+  }
+  
+  .feature-description {
+    font-size: 1rem;
+    opacity: 0.9;
+  }

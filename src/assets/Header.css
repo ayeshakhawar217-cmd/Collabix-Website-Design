@@ -1,0 +1,173 @@
+.simple-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 20px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  color: rgb(231, 150, 28);
+}
+
+/* Left side: logo only */
+.header-left {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Right side: nav + button */
+.nav-links {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+}
+
+.nav-links ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: rgb(231, 150, 28);
+}
+
+/* Logo Styling */
+.logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: black;
+}
+
+.highlight {
+  background-color: rgba(231, 150, 28, 1);
+  border-radius: 15px;
+  color: white;
+  padding: 0 5px;
+}
+
+.tagline {
+  font-size: 0.9rem;
+  color: #777;
+  margin-top: 0.2rem;
+}
+
+/* CTA Button */
+.cta-button {
+  background-color: #515253;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.4rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-left: 30px;
+}
+
+.cta-button:hover {
+  background-color: black;
+}
+
+/* Dropdown (if used) */
+.dropdown-wrapper {
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background-color: rgba(62, 60, 60, 0.9);
+  border: 1px solid black;
+  padding: 25px;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  width: 200px;
+  height: 600px;
+}
+
+.dropdown-menu li {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  cursor: pointer;
+}
+
+.dropdown-menu li:hover {
+  background-color: #f5f5f5;
+}
+
+/*.Header{
+    display:flex;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    width: 100%;
+    position:absolute;
+    justify-content: space-between;
+    align-items: center;  
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+    background: linear-gradient(135deg, #ece9f0, #c1d0e5, #ece9f0);
+    color: rgb(50, 5, 89);
+    padding: 25px;
+    text-align: center;
+    font-size: 28px;
+}
+
+.Header nav {
+    margin-left: auto;
+    font-size: 20px;
+    padding-left: 20px;
+    padding-right: 24px;
+  }
+  
+  .Header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+  }
+  
+  .Header nav ul li {
+    margin-right: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+
+  }
+  
+  .Header nav a {
+    text-decoration: none;
+    color: rgb(50, 5, 89);
+  }
+  
+  .Header nav a:hover {
+    background-color: rgb(27, 8, 81);
+    color:white;
+    border-radius: 25px;
+    padding: 10px;
+    transition: 0.5s;
+  }
+  
+
+.Header button {
+    background-color: #4CAF50;
+    color: #fff;
+    border: none;
+    padding: 1%;
+    font-size: 16px;
+    cursor: pointer;
+  }*/
+  
+  
+  
